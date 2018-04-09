@@ -9,5 +9,6 @@ The teacher decides which option to use and adds parts to the condition.
 
 ## Condition Parts 
 The condition parts refer to the achieved points of a student at a certain question. <br>
-For each part the teacher chooses the question, the comparison operator and the desired score.
+For each part the teacher chooses the question, the comparison operator and the desired score. <br>
+Questions that were not displayed behave as if the student achieved the grade 0.
 
